@@ -67,3 +67,14 @@ uint64_t delta=current->total_ticks-current->idle_ticks;
 what if idle>currrent..?
 
 Underlying concepts:CPU utilization from snapshots
+CPU Load=
+
+(Δtotal−Δidle)×100/Δtotal
+
+
+Attempt 2:
+8/10 score
+missed points:
+1.NULL check for adress passing of variables
+2.0-100 result clamping check
+
