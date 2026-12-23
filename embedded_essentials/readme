@@ -1,0 +1,7 @@
+Define the circular_buffer_t structure
+Implement initialization
+Implement is_empty() and is_full()
+Implement enqueue()
+Implement dequeue()
+Write a main() to test FIFO ordering
+Test full, empty and wraparound cases
